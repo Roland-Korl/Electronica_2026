@@ -71,3 +71,25 @@ Preklad: Cena za kartu bezpečnostných údajov (MSDS), UN 38.3 a protokoly na i
 Prepočet (môj): pri všetkých 4 verziách 3 400 USD; pri 2 vybraných verziách (napr. pack A a pack B vedľa seba) 1 700 USD.
 
 Neodpovedala: či katalógové rúrky už UN 38.3 majú, či sa náklady vrátia alebo započítajú pri sérii, a či je v cene aj výroba vzoriek na skúšku.
+
+## Cena skúšok UN 38.3 pre packy
+
+> The cost for MSDS, UN38.3, and air/sea transport identification reports is USD 850 per battery pack, with a turnaround time of 4–5 weeks.
+>
+> For the relevant certifications, we also sought out internationally recognized organizations to conduct the testing.
+>
+> The report provided can only be used in relation to your product.
+
+Preklad:
+
+> Cena za kartu bezpečnostných údajov (MSDS), UN 38.3 a protokoly o identifikácii pre leteckú a námornú prepravu je **850 USD za jeden batériový pack**, čas spracovania **4–5 týždňov**.
+>
+> Na príslušné certifikácie sme vybrali medzinárodne uznávané organizácie, ktoré skúšky robia.
+>
+> Vydaný protokol sa dá použiť len pre váš produkt.
+
+Výpočet (môj): pri všetkých 4 verziách 4 × 850 = **3 400 USD**; ak sa robí len pre vybrané finálne verzie (napr. 1 pre zariadenie A a 1 pre zariadenie B), **1 700 USD**.
+
+Neodpovedané: či katalógové rúrky už UN 38.3 majú a či sa náklady vrátia alebo započítajú pri sérii.
+
+Odporúčanie: skúšky objednať až po vyhodnotení vzoriek, len pre verzie, ktoré naozaj použijeme.
