@@ -61,3 +61,13 @@ Poznámky (môj záver, overiť so špeditérom alebo odborníkom na nebezpečn�
 Preklad: Skúšky robíme podľa EPS-BAT-SPEC_v2, začali sme ich tento týždeň.
 
 Poznámka: skúšky teda začali až v týždni od 30. 11. 2026 (nie 19. 11., keď ich Anne prisľúbila). Pri odhade „najmenej mesiac" možno výsledky čakať najskôr koncom decembra 2026, skôr v januári 2027.
+
+## Cena skúšok UN 38.3
+
+> The cost for MSDS, UN38.3, and air/sea transport identification reports is USD 850 per battery pack, with a turnaround time of 4–5 weeks.
+
+Preklad: Cena za kartu bezpečnostných údajov (MSDS), UN 38.3 a protokoly na identifikáciu pre leteckú a námornú prepravu je 850 USD za jeden batériový pack (typ), doba vybavenia 4–5 týždňov.
+
+Prepočet (môj): pri všetkých 4 verziách 3 400 USD; pri 2 vybraných verziách (napr. pack A a pack B vedľa seba) 1 700 USD.
+
+Neodpovedala: či katalógové rúrky už UN 38.3 majú, či sa náklady vrátia alebo započítajú pri sérii, a či je v cene aj výroba vzoriek na skúšku.
