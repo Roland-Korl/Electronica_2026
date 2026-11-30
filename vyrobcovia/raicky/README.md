@@ -33,6 +33,7 @@
 
 ## Zhrnutie rokovania
 
+- 2026-11-30: upravená ponuka 20261130: zásuvka 13,63 / 9,55 / 7,64 USD, kábel 2 m 22,73 / 15,90 / 12,30 USD (zníženie len o 6–10 %) ([záznam](komunikacia/2026-11-30_email_jerry-upravena-ponuka.md)).
 - 2026-11-27: ponuka zamietnutá: drahšia ako originál Amphenol z Mousera (10 ks asi 110 € so všetkým); cieľová cena 3–4 USD/ks.
 - 2026-11-27: cenová ponuka 20261127 ([záznam](komunikacia/2026-11-27_email_jerry-ponuka.md)).
 - 2026-11-27: Jerry potvrdil IEC 61076-2-109, IP67, pozlátené piny, DIP; panel max. 1,5 mm, 4,1 mm od panelu k pinom; poslal test Fluke 10GBASE-T (PASS) ([záznam](komunikacia/2026-11-27_email_jerry-odpovede-M12-X.md)).
