@@ -32,3 +32,11 @@ Polaritu pinu 1 (červený = plus) z fotiek s istotou neurčím; overiť po doru
 - [ ] Čakať na číslo zásielky (letecky DDP, 15–20 dní).
 - [ ] Po doručení: skontrolovať počet (5 ks z každej zo 4 verzií), polaritu (pin 1 = +), dĺžku vodičov (150 mm), rozmery, napätie naprázdno (≥ 3,64 V).
 - [x] Platba vyriešená e-mailom (Roland, 2026-11-30).
+
+## Ďalšia správa: stav skúšok
+
+> The batteries we have set up for testing are still undergoing evaluation; it will take some time before we have any results.
+
+Preklad: Batérie, ktoré sme dali na skúšky, sa ešte vyhodnocujú; výsledky budú až o nejaký čas.
+
+Skúšky podľa našich profilov (EPS-BAT-SPEC v2.0) bežia od 19. 11. 2026, Anne odhadovala najmenej mesiac.
