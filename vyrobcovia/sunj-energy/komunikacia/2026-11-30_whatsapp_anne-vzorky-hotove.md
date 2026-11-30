@@ -164,3 +164,10 @@ Roland: o odpočte nákladov nebudeme vyjednávať; skúšky packov zaplatíme, 
 > Thank you, Anne, I understand. We will come back to the tests when we choose the version for our series. Thank you for now!
 
 Po slovensky: Ďakujem, Anne, rozumiem. K skúškam sa vrátime, keď vyberieme verziu pre sériu. Zatiaľ ďakujem!
+
+## Záver konverzácie (10:21)
+
+> You are welcome😊😊😊
+> look forward to a long-term partnership.🤝🤝🤝
+
+Preklad: Rado sa stalo. 😊😊😊 Teším sa na dlhodobú spoluprácu. 🤝🤝🤝
