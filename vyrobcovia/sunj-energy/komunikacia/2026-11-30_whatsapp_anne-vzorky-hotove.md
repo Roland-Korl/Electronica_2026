@@ -93,3 +93,40 @@ Výpočet (môj): pri všetkých 4 verziách 4 × 850 = **3 400 USD**; ak sa rob
 Neodpovedané: či katalógové rúrky už UN 38.3 majú a či sa náklady vrátia alebo započítajú pri sérii.
 
 Odporúčanie: skúšky objednať až po vyhodnotení vzoriek, len pre verzie, ktoré naozaj použijeme.
+
+## Ďalšia správa: cena skúšok UN 38.3
+
+> The cost for MSDS, UN38.3, and air/sea transport identification reports is USD 850 per battery pack, with a turnaround time of 4–5 weeks.
+> For the relevant certifications, we also sought out internationally recognized organizations to conduct the testing.
+> The report provided can only be used in relation to your product.
+> I think I should inform you in advance about the third-party testing, as well as the associated costs.😊
+
+Preklad:
+
+> Cena za kartu bezpečnostných údajov (MSDS), UN 38.3 a protokoly o identifikácii pre leteckú a námornú prepravu je **850 USD za každý batériový pack**, trvanie 4–5 týždňov.
+> Na príslušné certifikáty sme oslovili aj medzinárodne uznávané organizácie, ktoré skúšky vykonajú.
+> Vydaný protokol sa dá použiť len pre váš produkt.
+> Myslím, že by som vás mala vopred informovať o skúškach treťou stranou a o súvisiacich nákladoch. 😊
+
+Pri štyroch verziách by to bolo 4 × 850 = **3 400 USD**.
+
+## Názor Rolanda a vyhodnotenie (môj záver)
+
+Roland: nepoužívame batérie vyrobené špeciálne pre nás, ale štandardné packy Sunj; ak na ne skúšku majú, prečo ju platiť znova?
+
+- **Pri rúrkach je to oprávnené:** ER26500H + EPC1520 a ER34615H + EPC1520 s kondenzátorom hore sú v katalógu Sunj ako štandardné kombinované packy. Ak pre ne majú UN 38.3, mali by ho poskytnúť. Zmena vodičov a konektora podľa mojej znalosti spravidla nie je zmena konštrukcie, ktorá by vyžadovala nový test UN 38.3 (overiť).
+- **Pri verziách vedľa seba** je pravda skôr na strane Sunj: výkresy vznikli pre nás, takže je to nová konštrukcia packu.
+- Anne v predchádzajúcej správe písala, že UN 38.3 majú pre **články**, nie pre packy. Treba sa priamo opýtať, či majú protokol aj pre katalógové packy.
+- **Skúšky teraz nie sú potrebné:** treba ich až pred sériovými dodávkami a len pre verziu, ktorú po testoch vzoriek vyberieme. Navrhnúť odklad a započítanie nákladov do sériovej objednávky.
+
+## Odpoveď (po anglicky, nahrádza predchádzajúci neodoslaný návrh)
+
+> Thank you, Anne, for informing us in advance.
+>
+> I would like to clarify one point. We do not use a battery made specially for us: the straight versions are your standard catalog packs ER26500H + EPC1520 and ER34615H + EPC1520 (capacitor on top), only with our wire length and XH-2P connector. Do you already have UN 38.3, MSDS and transport reports for these standard packs? If yes, please send them to us. In this case we do not understand why a new test should be necessary.
+>
+> For the side-by-side versions, we understand that a new test may be needed. However, we do not need the reports now. First we will test the samples, and then we will choose one or two versions for our series. We will order the tests only for these versions, before the series delivery. Could the testing cost then be deducted from the series order?
+>
+> Thank you!
+
+Po slovensky: Ďakujem, Anne, že nás informujete vopred. Chcem vyjasniť jednu vec. Nepoužívame batériu vyrobenú špeciálne pre nás: rovné verzie sú vaše štandardné katalógové packy ER26500H + EPC1520 a ER34615H + EPC1520 (kondenzátor hore), len s našou dĺžkou vodičov a konektorom XH-2P. Máte už protokoly UN 38.3, MSDS a o preprave pre tieto štandardné packy? Ak áno, pošlite nám ich. V takom prípade nechápeme, prečo by bola potrebná nová skúška. Pri verziách vedľa seba chápeme, že nová skúška môže byť potrebná. Protokoly však teraz nepotrebujeme. Najprv otestujeme vzorky a potom vyberieme jednu alebo dve verzie pre sériu. Skúšky objednáme len pre tieto verzie, pred sériovou dodávkou. Dali by sa potom náklady na skúšky odpočítať zo sériovej objednávky? Ďakujem!
