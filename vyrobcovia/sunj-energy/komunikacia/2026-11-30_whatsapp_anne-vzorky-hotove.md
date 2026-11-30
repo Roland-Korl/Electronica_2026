@@ -130,3 +130,29 @@ Roland: nepoužívame batérie vyrobené špeciálne pre nás, ale štandardné 
 > Thank you!
 
 Po slovensky: Ďakujem, Anne, že nás informujete vopred. Chcem vyjasniť jednu vec. Nepoužívame batériu vyrobenú špeciálne pre nás: rovné verzie sú vaše štandardné katalógové packy ER26500H + EPC1520 a ER34615H + EPC1520 (kondenzátor hore), len s našou dĺžkou vodičov a konektorom XH-2P. Máte už protokoly UN 38.3, MSDS a o preprave pre tieto štandardné packy? Ak áno, pošlite nám ich. V takom prípade nechápeme, prečo by bola potrebná nová skúška. Pri verziách vedľa seba chápeme, že nová skúška môže byť potrebná. Protokoly však teraz nepotrebujeme. Najprv otestujeme vzorky a potom vyberieme jednu alebo dve verzie pre sériu. Skúšky objednáme len pre tieto verzie, pred sériovou dodávkou. Dali by sa potom náklady na skúšky odpočítať zo sériovej objednávky? Ďakujem!
+
+## Odpoveď Anne (09:58–10:03) a certifikáty článkov
+
+> We have conducted relevant tests on individual battery cells. As for battery packs, since different clients have specific requirements regarding connectors and cable lengths, we manufacture them according to each client's unique specifications; therefore, they are not interchangeable between different clients. (09:58)
+> Regarding third-party testing fees, these can be offset against the order cost if the order quantity reaches 5,000 units or more.😊 (10:03)
+
+Preklad:
+
+> Príslušné skúšky sme urobili pre samotné články. Batériové packy vyrábame podľa špecifikácie každého zákazníka, lebo zákazníci majú rôzne požiadavky na konektory a dĺžky káblov; preto nie sú zameniteľné medzi zákazníkmi.
+> Poplatky za skúšky treťou stranou sa dajú odpočítať z ceny objednávky, ak objednávka dosiahne **5 000 ks alebo viac**. 😊
+
+Prílohy: certifikáty a protokoly **článkov** ([prehľad](../dokumenty/certifikaty-clankov/PREHLAD_certifikatov_sk.md)): UN 38.3 pre ER26500H (2019) a ER34615H, protokoly pre leteckú a námornú prepravu, MSDS, EMC, RoHS. Pre packy s EPC1520 protokol nemajú.
+
+Predchádzajúci návrh odpovede (o katalógových packoch) Roland neposlal; nahrádza ho nový.
+
+## Odpoveď (po anglicky)
+
+> Thank you, Anne, for the explanation and the cell reports. I understand that the reports are for the cells and that the packs need their own reports.
+>
+> We do not need the pack reports now. First we will test the samples, then we will choose the version for our series, and we will order the tests only for this version before the series delivery.
+>
+> About the offset: our series will start with 1,000–3,000 pcs per year per pack. Could the testing cost be offset already from 3,000 pcs, or deducted step by step from the first orders?
+>
+> Thank you!
+
+Po slovensky: Ďakujem, Anne, za vysvetlenie a protokoly článkov. Rozumiem, že protokoly sú pre články a packy potrebujú vlastné. Protokoly pre packy teraz nepotrebujeme. Najprv otestujeme vzorky, potom vyberieme verziu pre sériu a skúšky objednáme len pre ňu, pred sériovou dodávkou. K odpočítaniu: séria začne s 1 000–3 000 ks ročne na pack. Dali by sa náklady na skúšky odpočítať už od 3 000 ks, alebo postupne z prvých objednávok? Ďakujem!
