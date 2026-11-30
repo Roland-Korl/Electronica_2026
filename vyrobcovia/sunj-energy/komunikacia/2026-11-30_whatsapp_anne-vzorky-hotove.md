@@ -156,3 +156,11 @@ Predchádzajúci návrh odpovede (o katalógových packoch) Roland neposlal; nah
 > Thank you!
 
 Po slovensky: Ďakujem, Anne, za vysvetlenie a protokoly článkov. Rozumiem, že protokoly sú pre články a packy potrebujú vlastné. Protokoly pre packy teraz nepotrebujeme. Najprv otestujeme vzorky, potom vyberieme verziu pre sériu a skúšky objednáme len pre ňu, pred sériovou dodávkou. K odpočítaniu: séria začne s 1 000–3 000 ks ročne na pack. Dali by sa náklady na skúšky odpočítať už od 3 000 ks, alebo postupne z prvých objednávok? Ďakujem!
+
+## Rozhodnutie a odoslaná odpoveď
+
+Roland: o odpočte nákladov nebudeme vyjednávať; skúšky packov zaplatíme, ak budú potrebné. Predchádzajúci návrh sa neposiela.
+
+> Thank you, Anne, I understand. We will come back to the tests when we choose the version for our series. Thank you for now!
+
+Po slovensky: Ďakujem, Anne, rozumiem. K skúškam sa vrátime, keď vyberieme verziu pre sériu. Zatiaľ ďakujem!
