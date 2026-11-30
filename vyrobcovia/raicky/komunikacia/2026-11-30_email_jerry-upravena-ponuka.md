@@ -32,3 +32,19 @@ Doprava rovnaká (vzorky 50 USD; pri 5 m kábloch stále 1 670 / 3 204 USD bez v
 - Zníženie je len o 6–10 %. **Cieľ 3–4 USD/ks** je stále ďaleko (pri 1 000 ks 7,64 USD).
 - Tvrdenie „v porovnaní s Amphenolom určite nižšia cena" nesedí pri malých množstvách: originál z Mousera 10 ks asi 110 € so všetkým (asi 11 €/ks), náhrada 13,63 USD/ks + doprava.
 - Sám uvádza, že v Číne sú aj lacnejšie náhrady.
+
+## Rozhodnutie a odpoveď
+
+Roland: Raicky necháme v zálohe; odpovedať zdvorilo, že ponuku zvážime a ozveme sa.
+
+> Dear Jerry,
+>
+> Thank you very much for the revised quotation and for all your technical support.
+>
+> We will review your offer internally together with our other options and let you know our decision as soon as possible.
+>
+> Best regards,
+> Roland Korl
+> E.P.S. Germany GmbH
+
+Po slovensky: Veľmi pekne ďakujem za upravenú ponuku a za všetku technickú podporu. Vašu ponuku interne zvážime spolu s ďalšími možnosťami a naše rozhodnutie vám oznámime čo najskôr.
