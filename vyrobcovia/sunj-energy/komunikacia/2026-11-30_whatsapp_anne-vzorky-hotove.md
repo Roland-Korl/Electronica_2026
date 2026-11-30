@@ -53,3 +53,11 @@ Poznámky (môj záver, overiť so špeditérom alebo odborníkom na nebezpečn�
 - Rúrky ER26500H + EPC1520 a ER34615H + EPC1520 sú v katalógu Sunj ako štandardné kombinované packy; je možné, že pre ne už UN 38.3 majú. Opýtať sa.
 - Vypýtať odhad ceny skúšok (na každú zo 4 verzií alebo spoločne) a či sa náklady vrátia / započítajú pri sériovej objednávke.
 - Na otázku, o aké skúšky ide v predchádzajúcej správe, zatiaľ neodpovedala.
+
+## Odpoveď na otázku o skúškach
+
+> We conducted the testing in accordance with EPS-BAT-SPEC_v2, with the testing process beginning this week.
+
+Preklad: Skúšky robíme podľa EPS-BAT-SPEC_v2, začali sme ich tento týždeň.
+
+Poznámka: skúšky teda začali až v týždni od 30. 11. 2026 (nie 19. 11., keď ich Anne prisľúbila). Pri odhade „najmenej mesiac" možno výsledky čakať najskôr koncom decembra 2026, skôr v januári 2027.

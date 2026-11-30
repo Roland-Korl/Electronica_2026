@@ -85,7 +85,7 @@ Otvorené:
 - [x] Zaplatené 20. 11. 2026: 175 USD (160,11 EUR), poplatky SHA ([záznam](komunikacia/2026-11-23_email_anne-stav-platby.md)).
 - [ ] Poslať Anne potvrdenie o platbe, čakať na potvrdenie prijatia a číslo zásielky (výroba 5–7 prac. dní + 15–20 dní letecky).
 - [x] DIČ poslané, je na proforma faktúre.
-- [ ] Čakať na výsledky skúšok (najmenej mesiac, od 2026-11-19).
+- [ ] Čakať na výsledky skúšok podľa EPS-BAT-SPEC v2.0 (začali v týždni od 2026-11-30; najskôr koniec decembra, skôr január 2027).
 - [ ] Poslať Anne profil záťaže oboch zariadení (impulz, dĺžka, trvalý prúd) na overenie kapacity pri −30 °C a využiteľnej kapacity 6,7 Ah. Podklad: [EPS-BAT-LP, preklad](navrhy/EPS-BAT-LP_profily-zataze_sk.md) (časti 1 a 5 ešte opisujú pôvodné packy BAT-01/02; profil BAT-02 so 161 µA nezodpovedá 19 Ah na 3 roky, treba vyjasniť).
 - [ ] Rozhodnúť o cieľovej cene (zatiaľ nesdeľovať) a o spôsobe dopravy vzoriek (DHL 10–12 dní alebo letecky 15–20 dní).
 - [ ] Ceny pri 5 000 ks a viac, a pri objeme okolo 50 000 zariadení ročne.
