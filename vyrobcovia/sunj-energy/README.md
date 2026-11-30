@@ -66,6 +66,8 @@ Firma: SUNJ Energy (Luoyang) Co., Ltd, založená 2017, areál 33 300 m², ISO 9
 
 ## Otvorené otázky
 
+- [ ] **Vzorky hotové 30. 11. 2026**, odchádzajú cez špeditéra v Shenzhene; čakať na číslo zásielky ([záznam](komunikacia/2026-11-30_whatsapp_anne-vzorky-hotove.md)). Po doručení skontrolovať polaritu, vodiče, rozmery a napätie.
+
 Vyriešené:
 - [x] Vodotesnosť: nie je potrebná, zariadenie bude vo vodotesnej krabičke (2026-11-17).
 - [x] Konektor: XH-2P, červený na pine 1, čierny na pine 2, kábel 100 ± 5 mm (na výkresoch z 2026-11-18).
