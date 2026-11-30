@@ -66,6 +66,8 @@ Firma: SUNJ Energy (Luoyang) Co., Ltd, založená 2017, areál 33 300 m², ISO 9
 
 ## Otvorené otázky
 
+- [ ] UN 38.3 / MSDS / preprava: Sunj má pre články, pre packy by sme platili skúšky my. Vypýtať cenu, počet verzií, či katalógové rúrky už majú UN 38.3, a či sa náklady započítajú pri sérii.
+
 - [ ] **Vzorky hotové 30. 11. 2026**, odchádzajú cez špeditéra v Shenzhene; čakať na číslo zásielky ([záznam](komunikacia/2026-11-30_whatsapp_anne-vzorky-hotove.md)). Po doručení skontrolovať polaritu, vodiče, rozmery a napätie.
 
 Vyriešené:

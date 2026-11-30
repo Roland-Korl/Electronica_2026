@@ -40,3 +40,16 @@ Polaritu pinu 1 (červený = plus) z fotiek s istotou neurčím; overiť po doru
 Preklad: Batérie, ktoré sme dali na skúšky, sa ešte vyhodnocujú; výsledky budú až o nejaký čas.
 
 Skúšky podľa našich profilov (EPS-BAT-SPEC v2.0) bežia od 19. 11. 2026, Anne odhadovala najmenej mesiac.
+
+## Ďalšia správa: skúšky UN 38.3 pre packy
+
+> Regarding the test reports mentioned in point 8 of the battery pack specifications: while we have already conducted MSDS, UN38.3, and safe transport testing for the individual battery cells, battery packs are typically customized for specific clients. Therefore, should you require such testing, you will be responsible for covering the associated testing costs.
+
+Preklad: K skúšobným protokolom z bodu 8 špecifikácie packov: kartu bezpečnostných údajov (MSDS), UN 38.3 a skúšky bezpečnej prepravy máme pre samotné články. Batériové packy sa však zvyčajne robia na mieru konkrétnym zákazníkom. Ak tieto skúšky pre packy budete potrebovať, náklady na ne hradíte vy.
+
+Poznámky (môj záver, overiť so špeditérom alebo odborníkom na nebezpečný tovar):
+- Bod 8 EPS-BAT-SPEC v2.0: UN 38.3, IEC 60086-4, nariadenie EÚ 2023/1542, karta bezpečnostných údajov, preprava UN 3090 / UN 3091.
+- Podľa mojej znalosti sa UN 38.3 vyžaduje pre každý typ článku **aj batérie (packu)** pred prepravou; pri sériovej dodávke packov a pri uvedení zariadení na trh EÚ to budeme potrebovať. Pre vzorky (prototypy) existujú výnimky, preto mohli vzorky odísť aj bez toho.
+- Rúrky ER26500H + EPC1520 a ER34615H + EPC1520 sú v katalógu Sunj ako štandardné kombinované packy; je možné, že pre ne už UN 38.3 majú. Opýtať sa.
+- Vypýtať odhad ceny skúšok (na každú zo 4 verzií alebo spoločne) a či sa náklady vrátia / započítajú pri sériovej objednávke.
+- Na otázku, o aké skúšky ide v predchádzajúcej správe, zatiaľ neodpovedala.
