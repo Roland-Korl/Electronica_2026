@@ -1,6 +1,6 @@
 # 2026-11-30 – Anne (Sunj): vzorky sú hotové, odosielajú sa
 
-- **Typ:** chat (WhatsApp) alebo email
+- **Typ:** chat (WhatsApp)
 - **Smer:** prijaté
 - **Od:** Anne Li, Sunj Energy
 - **Fotky:** [ER34615H vedľa seba](../obrazky/2026-11-30_vzorka_ER34615H-EPC1520_vedla-seba.jpg), [ER34615H rúrka](../obrazky/2026-11-30_vzorka_ER34615H-EPC1520_rurka.jpg), [ER26500H rúrka](../obrazky/2026-11-30_vzorka_ER26500H-EPC1520_rurka.jpg), [ER26500H vedľa seba](../obrazky/2026-11-30_vzorka_ER26500H-EPC1520_vedla-seba.jpg)
@@ -31,4 +31,4 @@ Polaritu pinu 1 (červený = plus) z fotiek s istotou neurčím; overiť po doru
 
 - [ ] Čakať na číslo zásielky (letecky DDP, 15–20 dní).
 - [ ] Po doručení: skontrolovať počet (5 ks z každej zo 4 verzií), polaritu (pin 1 = +), dĺžku vodičov (150 mm), rozmery, napätie naprázdno (≥ 3,64 V).
-- [ ] Potvrdenie prijatia platby od Anne zatiaľ neprišlo (spomenúť pri ďalšej správe).
+- [x] Platba vyriešená e-mailom (Roland, 2026-11-30).
