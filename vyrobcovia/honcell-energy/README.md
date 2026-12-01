@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| **Stav** | rokovanie |
+| **Stav** | ponuka |
 | **Web** | www.honcell.com |
 | **Krajina / mesto** | Čína, Shenzhen (Guangdong) |
 | **Stretli sme sa** | Electronica 2026, Mníchov (presný dátum a stánok doplniť) |
-| **Ďalší krok** | potvrdiť polaritu, vypýtať verzie vedľa seba, dátové listy a ceny |
-| **Termín** | doplniť |
+| **Ďalší krok** | opraviť adresu doručenia, vyjasniť dátový list B a PTC, predĺžiť platnosť ponuky, objednať vzorky |
+| **Termín** | ponuka platí do 2026-12-08 |
 
 ## Kontaktné osoby
 
@@ -26,14 +26,15 @@
 
 ## Obchodné podmienky
 
-- Cena / cenník: zatiaľ nie
+- Cena / cenník ([ponuka HCQUOZDE02](navrhy/2026-12-01_honcell_ponuka_HCQUOZDE02.pdf), USD, EXW, platí do 8. 12. 2026): pack A 4,65 (vzorky) / 3,10 (1 000) / 2,99 (5 000); pack B 6,95 / 4,63 / 4,55. MOQ 1 000 ks.
 - MOQ (min. množstvo): zatiaľ nie
 - Dodacia lehota: vzorky 25 dní (3–5 ks ručne vyrobených)
-- Platobné podmienky: zatiaľ nie
+- Platobné podmienky: T/T vopred; preprava kuriérom
 - Exkluzivita / distribúcia: zatiaľ nie
 
 ## Zhrnutie rokovania
 
+- 2026-12-01: ponuka a dátové listy; pack A vedľa seba upravený na 26 × 40,5 × 51 mm ([záznam](komunikacia/2026-12-01_email_yolanda-ponuka-datasheety.md)).
 - 2026-11-27: potvrdená polarita, poslané verzie vedľa seba pre A aj B; testy napätia po objednaní vzoriek; ceny zatiaľ nie.
 - 2026-11-26: Honcell navrhol pack A (HCER26500ZC) a pack B (HCER34615ZC), oba ako rúrka; pack B sa do 65 mm nezmestí.
 - 2026-11-18: Yolanda poslala návrh HCER26500 + UPC1520 podľa pôvodného dopytu (Ø28 × 80 mm) a pýta sa na montáž (skladáme sami alebo hotový pack) a na pripojenie výstupu.
@@ -43,7 +44,10 @@
 - [x] EPS-BAT-SPEC v2.0 poslaná, návrh pre oba packy prišiel (2026-11-26).
 - [x] Polarita: pin 1 = plus (červený), pin 2 = mínus (čierny).
 - [x] Verzie vedľa seba: A 27 × 41 × 51 mm / 70 g, B 34 × 48 × 61,5 mm / 120 g (zmestí sa).
-- [ ] Dátové listy, hmotnosti, využiteľná kapacita pri profiloch A a B.
+- [x] Dátové listy prišli (2026-12-01). Využiteľnú kapacitu pri profiloch zmerajú po objednaní vzoriek.
+- [ ] Dátový list packu B: v tabuľke rozmery holého článku (32,7 × 32,7 × 60,4) namiesto packu; opraviť. Odpor PTC SRS175 (max. 0,1 V pri 0,6 A).
+- [ ] Adresa doručenia: Rohr i. NB (nie Bad Blankenburg).
+- [ ] UN 38.3 pre pack (dátový list uvádza zhodu): poslať protokol.
 - [ ] Trvalý prúd 150 mA je na hranici rádiovej relácie (≈ 130–150 mA až 7 min): potvrdiť napätie pri tejto záťaži a pri −40 °C.
-- [ ] Ceny, dodacie podmienky, lehota vzoriek.
+- [x] Ceny, dodacie podmienky, lehota vzoriek (2026-12-01).
 - [ ] Overiť firmu (web, obchodný register).
