@@ -39,7 +39,7 @@
 ## Otvorené otázky
 
 - [x] EPS-BAT-SPEC v2.0 poslaná Sandy; je jediná kontaktná osoba.
-- [ ] Poslať reálny teplotný profil (EVE predpokladá 15 % pri 40 °C, 10 % pri 60 °C, 5 % pri 70 °C).
+- [ ] Poslať reálny teplotný profil (EVE predpokladá 15 % pri 40 °C, 10 % pri 60 °C, 5 % pri 70 °C); návrh: [teplotný profil](../../podklady/teplotny-profil_navrh.md).
 - [ ] Pack A s návrhovou hodnotou len 8,31 roka (cieľ 10): prepočítať s reálnymi teplotami.
 - [ ] Rozmery a hmotnosti packov so SPC1550A (pack B max. 65 × 50 × 38 mm, 120 g), zvodový prúd SPC1550A.
 - [ ] Ceny (+9 % od 20. 11. 2026).
