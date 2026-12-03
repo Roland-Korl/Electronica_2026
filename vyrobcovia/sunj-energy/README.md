@@ -68,7 +68,7 @@ Firma: SUNJ Energy (Luoyang) Co., Ltd, založená 2017, areál 33 300 m², ISO 9
 
 - [ ] UN 38.3 + MSDS + protokoly pre leteckú a námornú prepravu: **850 USD za typ packu**, 4–5 týždňov (Sunj má len pre články). Objednať až pre definitívne vybrané verzie; ešte zistiť, či katalógové rúrky už UN 38.3 majú a či sa náklady započítajú pri sérii.
 
-- [ ] **Vzorky hotové 30. 11. 2026**, odchádzajú cez špeditéra v Shenzhene; čakať na číslo zásielky ([záznam](komunikacia/2026-11-30_whatsapp_anne-vzorky-hotove.md)). Po doručení skontrolovať polaritu, vodiče, rozmery a napätie.
+- [ ] **Vzorky hotové 30. 11. 2026**, odchádzajú cez špeditéra v Shenzhene; číslo zásielky **00340434777256149691** (pravdepodobne DHL Paket Nemecko) ([záznam](komunikacia/2026-12-03_email_anne-cislo-zasielky.md)). Po doručení skontrolovať polaritu, vodiče, rozmery a napätie.
 
 Vyriešené:
 - [x] Vodotesnosť: nie je potrebná, zariadenie bude vo vodotesnej krabičke (2026-11-17).
