@@ -32,3 +32,13 @@
 - Číslo zásielky: **00340434777256149691**. Tvar (20 číslic začínajúcich 00340434) zodpovedá podľa mojej znalosti číslu zásielky **DHL Paket v Nemecku**; sledovať na www.dhl.de (overiť).
 - Adresa doručenia (z proformy): EPS Germany GmbH, Roland Korl, Hopfenlohestr. 16, 93352 Rohr i. NB, Nemecko, tel. +49 179 2683695.
 - V e-maile nie je uvedená adresa, ktorú majú potvrdiť; v odpovedi ju zopakovať celú.
+
+## Štítok zásielky (príloha e-mailu)
+
+[Štítok](../obrazky/2026-12-03_stitok-zasielky-vzorky.png): To: Roland Korl, Hopfenlohestr. 16, 93352 Rohr i. NB, Germany, tel. 49 179 2683695; referencia ZXTD120211495142C00267; čiarový kód (403)27693352+99000900098016 (smerovací kód DHL Paket s PSČ 93352) a číslo zásielky 00340434777256149691. Potvrdzuje DHL Paket v Nemecku.
+
+Adresa sedí (Roland potvrdil). Na štítku chýba názov firmy „EPS Germany GmbH", pri doručení na meno to nevadí.
+
+Odpoveď: krátke potvrdenie adresy.
+
+> Hello Anne, thank you, the address on the label is correct. Best regards, Roland
