@@ -6,8 +6,8 @@
 | **Web** | www.honcell.com |
 | **Krajina / mesto** | Čína, Shenzhen (Guangdong) |
 | **Stretli sme sa** | Electronica 2026, Mníchov (presný dátum a stánok doplniť) |
-| **Ďalší krok** | opraviť adresu doručenia, vyjasniť dátový list B a PTC, predĺžiť platnosť ponuky, objednať vzorky |
-| **Termín** | ponuka platí do 2026-12-08 |
+| **Ďalší krok** | rozhodnúť o objednávke vzoriek (proforma 316 USD, PayPal) |
+| **Termín** | proforma platí do 2027-01-02 |
 
 ## Kontaktné osoby
 
@@ -34,6 +34,7 @@
 
 ## Zhrnutie rokovania
 
+- 2026-12-03: proforma na vzorky 20 ks (116 USD + doprava 200 USD = 316 USD, PayPal); PTC 0,040–0,090 Ω; rovné verzie menšie (A Ø26,5 × 65, B Ø33,5 × 76); cenník certifikácií ([záznam](komunikacia/2026-12-03_email_yolanda-proforma-vzorky.md)).
 - 2026-12-01: ponuka a dátové listy; pack A vedľa seba upravený na 26 × 40,5 × 51 mm ([záznam](komunikacia/2026-12-01_email_yolanda-ponuka-datasheety.md)).
 - 2026-11-27: potvrdená polarita, poslané verzie vedľa seba pre A aj B; testy napätia po objednaní vzoriek; ceny zatiaľ nie.
 - 2026-11-26: Honcell navrhol pack A (HCER26500ZC) a pack B (HCER34615ZC), oba ako rúrka; pack B sa do 65 mm nezmestí.
@@ -45,9 +46,10 @@
 - [x] Polarita: pin 1 = plus (červený), pin 2 = mínus (čierny).
 - [x] Verzie vedľa seba: A 27 × 41 × 51 mm / 70 g, B 34 × 48 × 61,5 mm / 120 g (zmestí sa).
 - [x] Dátové listy prišli (2026-12-01). Využiteľnú kapacitu pri profiloch zmerajú po objednaní vzoriek.
-- [ ] Dátový list packu B: v tabuľke rozmery holého článku (32,7 × 32,7 × 60,4) namiesto packu; opraviť. Odpor PTC SRS175 (max. 0,1 V pri 0,6 A).
-- [ ] Adresa doručenia: Rohr i. NB (nie Bad Blankenburg).
-- [ ] UN 38.3 pre pack (dátový list uvádza zhodu): poslať protokol.
+- [x] Dátový list packu B opravený (34 × 48 × 61,5 mm); PTC 0,040–0,090 Ω, teda 24–54 mV pri 0,6 A (vyhovuje).
+- [x] Adresa doručenia na proforme správne (Rohr i. NB).
+- [x] UN 38.3 pre pack treba zvlášť: balík 1 000 USD (UN 38.3 + MSDS + preprava) alebo 500 USD len UN 38.3; nariadenie EÚ o batériách 1 400 USD.
+- [ ] Proforma: preklep pri packu A (impulz 1 ms namiesto 1 s), mena CNY vs. USD; doprava 200 USD drahá.
 - [ ] Trvalý prúd 150 mA je na hranici rádiovej relácie (≈ 130–150 mA až 7 min): potvrdiť napätie pri tejto záťaži a pri −40 °C.
 - [x] Ceny, dodacie podmienky, lehota vzoriek (2026-12-01).
 - [ ] Overiť firmu (web, obchodný register).
