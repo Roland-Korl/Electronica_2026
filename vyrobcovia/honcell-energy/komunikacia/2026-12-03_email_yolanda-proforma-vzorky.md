@@ -97,3 +97,31 @@ Poznámky v cenníku: ceny nezahŕňajú vzorky (výroba vzoriek asi 4 týždne)
 - **PayPal** je pre prvú platbu bezpečnejší ako bankový prevod (ochrana kupujúceho).
 - **Rovné verzie sa zmenšili:** pack A Ø26,5 × 65 mm (predtým 28 × 80), pack B Ø33,5 × 76 mm (do priestoru 65 mm sa stále nezmestí).
 - **UN 38.3 pre pack:** balík 1 000 USD (UN 38.3 + MSDS + preprava) alebo 500 USD len UN 38.3; Sunj 850 USD. Platí za verziu packu.
+
+## Ďalšie e-maily (2026-12-04): spôsob dopravy
+
+Originál 1:
+
+> Dear Roland, Really appreciate your reminder. We have corrected the peak discharge and currency in the PI, and will send you the updated PI after confirming the shipping method.
+> Shipment: If you are okay with a longer lead time for shipping, we can go with the air line service. Usually it takes 15-25 days and costs USD 120.00. (The transit time for DHL is usually 8-11 days.)
+> Which option would you prefer? I will update it accordingly on PI later.
+
+Originál 2:
+
+> Dear Roland, Just a quick note regarding the shipment. Usually, the DHL service does not cover customs clearance, while the air freight line includes customs clearance and tax. Looking forward to your reply.
+
+Preklad:
+
+> Ďakujem za pripomienku. V proforme sme opravili impulz aj menu; aktualizovanú proformu pošleme po potvrdení spôsobu dopravy.
+> Doprava: ak vám nevadí dlhšia doba, môžeme poslať leteckou linkou. Zvyčajne to trvá 15–25 dní a stojí 120 USD. (DHL trvá zvyčajne 8–11 dní.)
+> Ktorú možnosť chcete? Podľa toho upravím proformu.
+>
+> Krátka poznámka k doprave: DHL zvyčajne nezahŕňa colné konanie, kým letecká linka zahŕňa colné konanie aj dane.
+
+| | DHL | Letecká linka |
+|---|---|---|
+| Cena | 200 USD | **120 USD** |
+| Doba | 8–11 dní | 15–25 dní |
+| Clo a dovozná DPH | **platíme my** (a riešime colné konanie) | **v cene** (ako DDP) |
+
+Odporúčanie: letecká linka (lacnejšia o 80 USD, bez colného konania; vzorky Sunj idú rovnako).
