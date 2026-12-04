@@ -29,7 +29,7 @@
 - Cena / cenník ([ponuka HCQUOZDE02](navrhy/2026-12-01_honcell_ponuka_HCQUOZDE02.pdf), USD, EXW, platí do 8. 12. 2026): pack A 4,65 (vzorky) / 3,10 (1 000) / 2,99 (5 000); pack B 6,95 / 4,63 / 4,55. MOQ 1 000 ks.
 - MOQ (min. množstvo): zatiaľ nie
 - Dodacia lehota: vzorky 25 dní (3–5 ks ručne vyrobených)
-- Platobné podmienky: T/T vopred; preprava kuriérom
+- Platobné podmienky: T/T vopred (vzorky ponúkli aj PayPal / Alipay; platíme bankovým prevodom); doprava vzoriek leteckou linkou 120 USD vrátane cla a DPH
 - Exkluzivita / distribúcia: zatiaľ nie
 
 ## Zhrnutie rokovania

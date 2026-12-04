@@ -125,3 +125,21 @@ Preklad:
 | Clo a dovozná DPH | **platíme my** (a riešime colné konanie) | **v cene** (ako DDP) |
 
 Odporúčanie: letecká linka (lacnejšia o 80 USD, bez colného konania; vzorky Sunj idú rovnako).
+
+## Odpoveď (letecká linka, platba bankovým prevodom)
+
+Roland: platba nie cez PayPal (firma nemá firemný PayPal), ale bankovým prevodom. V proforme je len účet PayPal, preto treba vypýtať bankové údaje.
+
+> Dear Yolanda,
+>
+> Thank you for the correction and the information. We prefer the air line service (USD 120, including customs clearance and tax).
+>
+> We would like to pay by bank transfer (T/T), not by PayPal. Please send us the updated PI with your company bank account details (bank name and address, account name, account number, SWIFT/BIC).
+>
+> Best regards,
+> Roland Korl
+> E.P.S. Germany GmbH
+
+Po slovensky: Ďakujem za opravu a informácie. Uprednostňujeme leteckú linku (120 USD vrátane colného konania a daní). Chceli by sme platiť bankovým prevodom, nie cez PayPal. Pošlite nám, prosím, aktualizovanú proformu s bankovými údajmi vašej firmy (názov a adresa banky, názov účtu, číslo účtu, SWIFT/BIC).
+
+Pred platbou overiť bankové údaje telefonicky na čísle Honcell z webu alebo z podpisu (+86-755-2100-5221), nie cez e-mail.
