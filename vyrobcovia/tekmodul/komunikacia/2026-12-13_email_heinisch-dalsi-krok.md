@@ -50,3 +50,25 @@
 > E.P.S. Germany GmbH
 
 Po slovensky: Ďakujem za otázku a podporu. Ako ďalší krok by sme radi objednali vzorky: po 5 ks ELNATH a LALANDE a 5 pigtailov SMA–MHF1 (100 mm). TARVOS je pre nás príliš veľká a len do −30 °C. Našli ste medzitým menšiu vonkajšiu anténu (IP67, do −40 °C, montáž cez stenu krabice)? Ak áno, vezmeme aj z nej 5 vzoriek. Testy u Synzenu radi využijeme, keď bude hotový prototyp krabice a osadenej dosky, pravdepodobne v novom roku. NDA dovtedy interne preveríme. Pošlite nám potvrdenie objednávky alebo faktúru za vzorky; adresa doručenia Rohr i. NB.
+
+## Rozhodnutie a odoslaná odpoveď
+
+Roland: objednať vzorky **ELNATH a LALANDE po 10 ks** (výnimka z pravidla 5 ks; pigtaily a TARVOS zatiaľ nie).
+
+> Hallo Herr Heinisch,
+>
+> vielen Dank für Ihre Nachfrage.
+>
+> Wir haben Interesse an Mustern der ELNATH (SZK-C-5L36-100-01) und der LALANDE (SZK-C-0L04-100-01), jeweils 10 Stück.
+>
+> Bitte senden Sie uns eine Auftragsbestätigung bzw. die Rechnung. Rechnungsadresse:
+> E.P.S. Germany GmbH, Rudolstädter Str. 15, 07422 Bad Blankenburg, USt-IdNr. DE318027623
+> Lieferadresse:
+> E.P.S. Germany GmbH, Roland Korl, Hopfenlohestr. 16, 93352 Rohr i. NB
+>
+> Vielen Dank und beste Grüße
+> Roland Korl
+> Leiter IT-Abteilung
+> E.P.S. Germany GmbH
+
+Po slovensky: Ďakujem za otázku. Máme záujem o vzorky ELNATH (SZK-C-5L36-100-01) a LALANDE (SZK-C-0L04-100-01), po 10 ks z každej. Pošlite nám, prosím, potvrdenie objednávky alebo faktúru. Fakturačná adresa: E.P.S. Germany GmbH, Rudolstädter Str. 15, 07422 Bad Blankenburg, DIČ DE318027623. Adresa doručenia: E.P.S. Germany GmbH, Roland Korl, Hopfenlohestr. 16, 93352 Rohr i. NB.
