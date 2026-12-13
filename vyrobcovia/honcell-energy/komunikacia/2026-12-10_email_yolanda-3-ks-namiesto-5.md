@@ -78,3 +78,20 @@ Roland: po kontrole s finančným oddelením platba **už odišla cez PayPal za 
 > E.P.S. Germany GmbH
 
 Po slovensky: Ďakujem za preverenie výrobného plánu. Overil som to s naším finančným oddelením: platba za celú proformu (5 ks z každého modelu, spolu 20 ks) už odišla cez PayPal. Potvrďte, prosím, keď ju dostanete. Keďže je zaplatené celé množstvo, chceli by sme ostať pri 5 ks z každého modelu. Ak to pred čínskym Novým rokom nie je možné, mohli by ste poslať 3 ks z každého modelu v januári a zvyšné 2 ks z každého modelu po čínskom Novom roku?
+
+## Oprava odpovede (2026-12-13)
+
+- Rozdelenie dodávky odpadá: dvakrát by sa platilo poštovné (Roland).
+- **Zaplatená suma cez PayPal: 248 USD.** Vzorky 116 USD + letecká linka 120 USD = 236 USD; rozdiel 12 USD je pravdepodobne poplatok PayPal (asi 5 %), overiť.
+
+> Dear Yolanda,
+>
+> Thank you for checking the production schedule. I have checked with our finance department: we have already paid USD 248.00 via PayPal for the complete order, 5 pcs per model (20 pcs in total) with the air line shipping. Please confirm when you receive it.
+>
+> We would like to receive all 20 pcs in one shipment, to avoid paying the shipping twice. Please send them as soon as all samples are ready, even if this is after the Chinese New Year.
+>
+> Best regards,
+> Roland Korl
+> E.P.S. Germany GmbH
+
+Po slovensky: Ďakujem za preverenie výrobného plánu. Overil som to s naším finančným oddelením: cez PayPal sme už zaplatili 248 USD za celú objednávku, 5 ks z každého modelu (spolu 20 ks) s leteckou linkou. Potvrďte, prosím, keď platbu dostanete. Chceli by sme všetkých 20 ks v jednej zásielke, aby sme neplatili dopravu dvakrát. Pošlite ich, prosím, hneď ako budú všetky vzorky hotové, aj keď to bude po čínskom Novom roku.
