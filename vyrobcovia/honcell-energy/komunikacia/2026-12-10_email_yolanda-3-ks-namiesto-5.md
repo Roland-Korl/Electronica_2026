@@ -62,3 +62,19 @@ E-mail 2:
 - Cena vzoriek pri 3 ks: 6 × 4,65 + 6 × 6,95 = **69,60 USD** (namiesto 116 USD) + doprava 120 USD.
 - Odchýlka od pravidla 5 ks z každej verzie (CLAUDE.md); rozhodne Roland.
 - „Cycle life" (životnosť pri cyklovaní) je pri primárnej batérii nepresný výraz, ide zrejme o kapacitu a výdrž pri skúškach.
+
+## Odpoveď (2026-12-13)
+
+Roland: po kontrole s finančným oddelením platba **už odišla cez PayPal za celú proformu** (20 ks, 5 ks z každej verzie). Presná suma (316 USD s DHL podľa proformy z 3. 12., alebo 236 USD s leteckou linkou) treba overiť vo výpise.
+
+> Dear Yolanda,
+>
+> Thank you for checking the production schedule. I have checked with our finance department: the payment for the complete PI (5 pcs per model, 20 pcs in total) has already been sent via PayPal. Please confirm when you receive it.
+>
+> Since the full quantity is already paid, we would like to keep 5 pcs per model. If this is not possible before the Chinese New Year, could you please send 3 pcs per model in January and the remaining 2 pcs per model after the Chinese New Year?
+>
+> Best regards,
+> Roland Korl
+> E.P.S. Germany GmbH
+
+Po slovensky: Ďakujem za preverenie výrobného plánu. Overil som to s naším finančným oddelením: platba za celú proformu (5 ks z každého modelu, spolu 20 ks) už odišla cez PayPal. Potvrďte, prosím, keď ju dostanete. Keďže je zaplatené celé množstvo, chceli by sme ostať pri 5 ks z každého modelu. Ak to pred čínskym Novým rokom nie je možné, mohli by ste poslať 3 ks z každého modelu v januári a zvyšné 2 ks z každého modelu po čínskom Novom roku?
