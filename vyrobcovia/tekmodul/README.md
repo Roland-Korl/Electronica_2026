@@ -37,6 +37,7 @@ Na strane EPS: pôvodne kolega p. Antal, teraz preberá **Roland Korl (vedúci I
 
 ## Zhrnutie rokovania
 
+- 2026-12-13: p. Heinisch sa pýta na ďalší krok ([záznam](komunikacia/2026-12-13_email_heinisch-dalsi-krok.md)); návrh: objednať vzorky ELNATH, LALANDE, pigtaily, testy Synzen po prototype krabice.
 - 2026-11-26: vzor NDA Synzen (taiwanské právo), dátový list TARVOS (195 × Ø13 mm, −30 až +65 °C), podklady na testy: krabica, osadená doska, typ batérie; vzorky v 1. januárovom týždni ([záznam](komunikacia/2026-11-26_email_heinisch-nda-tarvos.md)).
 - 2026-11-25: ponuka TM105075; Synzen odporúča ELNATH a TARVOS a ponúka bezplatné testy antén v našom dizajne ([záznam](komunikacia/2026-11-25_email_heinisch-ponuka-TM105075.md)).
 - 2026-11-24: Taoglas nepredávajú; navrhujú Synzen LALANDE (FPC, MHF1) a CALLISTO1 / TARVOS (vonkajšie, SMA) plus pigtaily; vzorky LALANDE a CALLISTO hneď ([záznam](komunikacia/2026-11-24_email_heinisch-lalande-callisto.md)).
