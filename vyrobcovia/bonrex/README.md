@@ -30,6 +30,7 @@
 
 ## Zhrnutie rokovania
 
+- 2026-12-14: Alana sa pripomenula cez WhatsApp ([záznam](komunikacia/2026-12-14_whatsapp_alana-pripomienka.md)).
 - 2026-11-24: Alana poslala úvodný e-mail a katalóg, pýta sa na naše požiadavky ([záznam](komunikacia/2026-11-24_email_alana-uvod.md)).
 
 ## Otvorené otázky
