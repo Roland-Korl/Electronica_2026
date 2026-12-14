@@ -6,7 +6,7 @@
 | **Web** | www.honcell.com |
 | **Krajina / mesto** | Čína, Shenzhen (Guangdong) |
 | **Stretli sme sa** | Electronica 2026, Mníchov (presný dátum a stánok doplniť) |
-| **Ďalší krok** | čakať na potvrdenie platby (PayPal, celá proforma) a termín vzoriek |
+| **Ďalší krok** | čakať na hotové vzorky (20 ks), snáď pred čínskym Novým rokom |
 | **Termín** | proforma platí do 2027-01-02 |
 
 ## Kontaktné osoby
@@ -34,6 +34,7 @@
 
 ## Zhrnutie rokovania
 
+- 2026-12-14: platba 248 USD potvrdená (proforma HCPIZDE07, zostatok 0); 20 vzoriek vo výrobe, urýchlené, snáď pred čínskym Novým rokom ([záznam](komunikacia/2026-12-14_email_yolanda-platba-prijata.md)).
 - 2026-12-13: vzorky zaplatené cez PayPal, **248 USD** (20 ks + letecká linka, rozdiel 12 USD asi poplatok PayPal); chceme všetkých 20 ks v jednej zásielke, aj po čínskom Novom roku ([záznam](komunikacia/2026-12-10_email_yolanda-3-ks-namiesto-5.md)).
 - 2026-12-03: proforma na vzorky 20 ks (116 USD + doprava 200 USD = 316 USD, PayPal); PTC 0,040–0,090 Ω; rovné verzie menšie (A Ø26,5 × 65, B Ø33,5 × 76); cenník certifikácií ([záznam](komunikacia/2026-12-03_email_yolanda-proforma-vzorky.md)).
 - 2026-12-01: ponuka a dátové listy; pack A vedľa seba upravený na 26 × 40,5 × 51 mm ([záznam](komunikacia/2026-12-01_email_yolanda-ponuka-datasheety.md)).
