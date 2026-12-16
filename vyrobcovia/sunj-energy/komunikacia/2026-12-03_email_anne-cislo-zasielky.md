@@ -63,3 +63,10 @@ Sledovanie: číslo 00340434777256149691 na www.dhl.de.
 - História: 3. 12. 2026, 0:26 – zásielka bola elektronicky ohlásená; 4. 12. 2026, 3:20 – zásielka je na ceste k DHL.
 
 Stav sa od 4. 12. nezmenil; podľa Anne (16. 12.) sa zásielka práve odovzdáva DHL (letecká preprava a preclenie pred odovzdaním DHL Paket).
+
+## WhatsApp 2026-12-16 (09:06–09:07)
+
+> OK, my friend🤗
+> When do your Christmas and New Year holidays begin?
+
+Preklad: Dobre, priateľ môj 🤗 Kedy vám začínajú vianočné a novoročné sviatky (dovolenka)?
