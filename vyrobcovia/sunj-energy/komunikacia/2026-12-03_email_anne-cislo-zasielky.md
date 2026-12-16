@@ -51,3 +51,15 @@ Odpoveď: krátke potvrdenie adresy.
 Preklad: Dobrý deň, Roland, pekné ráno 😊 Overila som to: vzorky sa práve odovzdávajú DHL; po odovzdaní ich budete môcť sledovať na oficiálnej stránke DHL.
 
 Sledovanie: číslo 00340434777256149691 na www.dhl.de.
+
+## Sledovanie DHL (stav 2026-12-16)
+
+[Snímka](../obrazky/2026-12-16_dhl-sledovanie-vzorky.png) zo stránky DHL „Sendung verfolgen" (sledovanie zásielky), v nemčine:
+
+- Odosielateľ: „shipper only, not seller" (len odosielateľ, nie predajca).
+- Stav: **„Sendung im Weitertransport zu DHL"** – zásielka je na ceste k DHL (piatok 4. 12. 2026, 3:20).
+- Adresát: Roland Korl, 93352 Rohr i. NB.
+- Zvolené miesto uloženia pri neprítomnosti: **Haustür** (pri vchodových dverách); po doručení príde e-mail. Miesto musí byť voľne a bezpečne prístupné na pozemku.
+- História: 3. 12. 2026, 0:26 – zásielka bola elektronicky ohlásená; 4. 12. 2026, 3:20 – zásielka je na ceste k DHL.
+
+Stav sa od 4. 12. nezmenil; podľa Anne (16. 12.) sa zásielka práve odovzdáva DHL (letecká preprava a preclenie pred odovzdaním DHL Paket).
