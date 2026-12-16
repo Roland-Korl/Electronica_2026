@@ -42,3 +42,12 @@ Adresa sedí (Roland potvrdil). Na štítku chýba názov firmy „EPS Germany G
 Odpoveď: krátke potvrdenie adresy.
 
 > Hello Anne, thank you, the address on the label is correct. Best regards, Roland
+
+## WhatsApp 2026-12-16: zásielka sa odovzdáva DHL
+
+> Hello Roland, good morning😊 (08:49)
+> I have checked and the sample is currently being handed over to DHL; you will be able to track it via the official DHL website once that is complete. (08:50)
+
+Preklad: Dobrý deň, Roland, pekné ráno 😊 Overila som to: vzorky sa práve odovzdávajú DHL; po odovzdaní ich budete môcť sledovať na oficiálnej stránke DHL.
+
+Sledovanie: číslo 00340434777256149691 na www.dhl.de.
