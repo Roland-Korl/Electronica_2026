@@ -52,3 +52,21 @@ Podľa ponuky TM105075, číslo zákazníka TM14799, objednávka e-mailom z 13. 
 Termín dodania: zatiaľ neurčený (TBD). Splatnosť faktúry 30 dní. Logistika zatvorená do 31. 12. 2026, takže dodanie v januári 2027.
 
 Poznámka: LALANDE je v objednávke za 2,00 USD/ks (v ponuke pri 100 ks 2,57 USD), ELNATH za 2,22 USD/ks podľa ponuky.
+
+## E-mail od p. Heinischa: jedna alebo dve zásielky?
+
+> Hallo Herr Korl
+> Wir haben die 10 Muster bei Synzen angefordert und diese sollten mit einer anstehenden Lieferung zu Anfang Januar mit verschickt werden.
+> Die Lalande Antennen hätten wir auch ab Lager.
+> Macht es Sinn diese 10 vorab zuzusenden oder kommen Sie vor dem kommenden Jahr nicht mehr zu praktischen Tests und wir verschicken die Antennen im Sinne der Kosteneffizienz sowie Umwelt in einem Paket?
+> Ich wünsche besinnliche Tage und einen tollen Start in ein erfolgreiches 2027
+> beste Grüße
+> Peter Heinisch
+
+Preklad:
+
+> Dobrý deň, pán Korl,
+> 10 vzoriek (ELNATH) sme si vyžiadali u Synzenu, mali by prísť s najbližšou dodávkou začiatkom januára.
+> Antény LALANDE máme aj na sklade.
+> Má zmysel poslať týchto 10 ks vopred, alebo sa pred novým rokom k praktickým testom už nedostanete a antény pošleme kvôli úspore nákladov a životnému prostrediu v jednom balíku?
+> Prajem pokojné sviatky a skvelý začiatok úspešného roka 2027.
