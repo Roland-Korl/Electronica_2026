@@ -47,3 +47,26 @@ Vzorky prevzaté, veľmi spokojný, prvé testy sľubné. **Rozhodnutie: verzia 
 > Roland
 
 Po slovensky: pôvodný text Rolanda vyššie (preklad do angličtiny na odoslanie).
+
+## Odpoveď Anne: vlastné označenie od 100 ks
+
+> Hello Roland,
+>
+> Thanks for your quickly reply and feedback! Placing the capacitors on the side is perfectly fine, we will customize the configuration according to your requirements.
+>
+> For marking on the batteries, we can customize the markings on the batteries according to your requirements, and the minimum order quantity is 100 units. You can send me your detailed requirements, and we can create a version for you to review.
+>
+> Looking forward to hearing your thought!
+>
+> Best regards
+> Anne Li
+
+Preklad:
+
+> Dobrý deň, Roland, ďakujem za rýchlu odpoveď a spätnú väzbu! Umiestnenie kondenzátorov na boku je úplne v poriadku, konfiguráciu prispôsobíme podľa vašich požiadaviek.
+>
+> Označenie na batériách vieme prispôsobiť podľa vašich požiadaviek, **minimálne množstvo je 100 ks**. Pošlite mi podrobné požiadavky a pripravíme vám návrh na schválenie.
+>
+> Teším sa na vašu odpoveď!
+
+Ďalší krok: pripraviť požiadavky na štítok (logo vo vektore, text, typové označenie, povinné údaje podľa nariadenia EÚ 2023/1542).

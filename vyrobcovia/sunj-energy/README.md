@@ -66,7 +66,7 @@ Firma: SUNJ Energy (Luoyang) Co., Ltd, založená 2017, areál 33 300 m², ISO 9
 
 ## Otvorené otázky
 
-- [ ] **Vzorky prevzaté 18. 12., prvé testy sľubné.** Vybraná verzia: **kondenzátor vedľa článku** (8,5 Ah aj 19 Ah). Opýtané: vlastné logo a označenie (OEM) a od akého množstva.
+- [ ] **Vzorky prevzaté 18. 12., prvé testy sľubné.** Vybraná verzia: **kondenzátor vedľa článku** (8,5 Ah aj 19 Ah). Vlastné logo a označenie (OEM) možné **od 100 ks**; poslať požiadavky na štítok, Sunj pripraví návrh.
 
 - [ ] UN 38.3 + MSDS + protokoly pre leteckú a námornú prepravu: **850 USD za typ packu**, 4–5 týždňov (Sunj má len pre články). Objednať až pre definitívne vybrané verzie; ešte zistiť, či katalógové rúrky už UN 38.3 majú a či sa náklady započítajú pri sérii.
 
