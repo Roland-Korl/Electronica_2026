@@ -28,3 +28,22 @@
 ## Poznámka
 
 Podľa Anne doručené 18. 12. 2026 (DHL, zásielka 00340434777256149691). Po prevzatí skontrolovať: počet (5 ks z každej zo 4 verzií), polaritu (pin 1 = +), vodiče 150 mm, rozmery, napätie naprázdno (≥ 3,64 V).
+
+## Odpoveď Rolanda (2026-12-21)
+
+Vzorky prevzaté, veľmi spokojný, prvé testy sľubné. **Rozhodnutie: verzia s kondenzátorom vedľa článku** pre 8,5 Ah aj 19 Ah. Záujem o **vlastné logo a označenie na packoch (OEM)**, dátum výroby ostáva; otázka na minimálne množstvo.
+
+> Hello Anne,
+>
+> Yes, I received the samples and I must say I am very satisfied. They look very professional.
+>
+> I have already done the first tests and so far the results look very promising 🙂
+>
+> What we found out is that we will need the 8.5 Ah and the 19 Ah batteries with the EPC capacitor on the side, not on top, because this version fits better into our projects.
+>
+> Another thing: we would like to have our own logo and our own marking on the batteries (the production date should of course stay), so basically an OEM version for us 🙂 Is this possible, and if yes, from what quantity?
+>
+> Best regards,
+> Roland
+
+Po slovensky: pôvodný text Rolanda vyššie (preklad do angličtiny na odoslanie).
