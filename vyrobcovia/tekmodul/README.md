@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Stav** | ponuka |
+| **Stav** | objednavka |
 | **Web** | www.tekmodul.de |
 | **Krajina / mesto** | Nemecko, München |
 | **Stretli sme sa** | Electronica 2026, Mníchov, stánok tekmodul (rozhovor kolegu p. Antala s p. Mosandlom) |
@@ -49,7 +49,7 @@ Na strane EPS: pôvodne kolega p. Antal, teraz preberá **Roland Korl (vedúci I
 - [ ] Riešenie antény pre kovovú krabicu: vonkajšia anténa so SMA (CALLISTO1 / TARVOS) + pigtail z U.FL na stenu krabice; upresniť rozmer antény a dĺžku pigtailu.
 - [x] Konektor MHF1 (U.FL); FPC max. ako FXUB63; vonkajšia anténa čo najmenšia (ideálne ako minca 2 €) na hliníkovú krabicu; pigtail do 150 mm.
 - [x] Ponuka pre 100 / 1 000 / 5 000 ks (TM105075).
-- [ ] Vzorky ELNATH a LALANDE po 10 ks objednané (2026-12-13); čakať na potvrdenie objednávky a faktúru.
+- [x] Vzorky ELNATH a LALANDE po 10 ks potvrdené (objednávka TM207032, 66,88 USD s DPH, splatnosť 30 dní); dodanie v januári 2027, termín sa potvrdí.
 - [x] Rozmer TARVOS: 195 × Ø13 mm, prevádzka len −30 až +65 °C (nevyhovuje); vypýtať menšiu vonkajšiu anténu do −40 °C.
 - [ ] Konektor ELNATH (MHFa1 alebo MHF1 / U.FL?).
 - [ ] NDA: rozhodnúť (vzor Synzen s taiwanským právom alebo vlastná NDA), zahrnúť tekmodul, podpis konateľom.

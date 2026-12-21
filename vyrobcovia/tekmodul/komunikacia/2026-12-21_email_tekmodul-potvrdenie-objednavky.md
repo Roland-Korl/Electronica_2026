@@ -1,0 +1,54 @@
+# 2026-12-21 – e-mail od tekmodul: predbežné potvrdenie objednávky TM207032
+
+- **Typ:** email (v nemčine)
+- **Smer:** prijaté
+- **Od:** Feyikemi Uwumarogie, Inside Sales, tekmodul GmbH (auftrag@tekmodul.de, +49 89 90411829-35)
+- **Príloha:** [potvrdenie objednávky TM207032](../navrhy/2026-12-21_tekmodul_potvrdenie-objednavky_TM207032.pdf)
+
+## Pôvodný text (originál, nemčina)
+
+> Sehr geehrter Herr korl,
+>
+> vielen Dank für Ihre Bestellung.
+>
+> Anbei übersenden wir Ihnen unsere vorab Auftragsbestätigung.
+>
+> Der Liefertermin wird Ihnen nachträglich bestätigt.
+>
+> Haben Sie Fragen? Gern sind wir für Sie da!
+>
+> Mit freundlichen Grüßen
+> Feyikemi Uwumarogie
+>
+> FYI: End of the year - logistics closing 11.-31.12.2026
+
+## Preklad do slovenčiny
+
+> Vážený pán Korl,
+>
+> ďakujeme za vašu objednávku.
+>
+> V prílohe posielame predbežné potvrdenie objednávky.
+>
+> Termín dodania vám potvrdíme dodatočne.
+>
+> Máte otázky? Radi vám pomôžeme.
+>
+> Pre informáciu: koniec roka – logistika zatvorená od 11. do 31. 12. 2026.
+
+## Potvrdenie objednávky TM207032 (21. 12. 2026)
+
+Podľa ponuky TM105075, číslo zákazníka TM14799, objednávka e-mailom z 13. 12. 2026. Fakturačná adresa Bad Blankenburg, doručenie Rohr i. NB (správne).
+
+| Pol. | Položka | Ks | Cena/ks (USD) | Spolu |
+|---|---|---|---|---|
+| 1 | LALANDE SZK-C-0L04-100-01 | 10 | 2,00 | 20,00 |
+| 2 | ELNATH SZK-C-5L36-100-01 | 10 | 2,22 | 22,20 |
+| 3 | Poštovné | 1 | 14,00 | 14,00 |
+| | **Spolu bez DPH** | | | **56,20** |
+| | DPH 19 % | | | 10,68 |
+| | **Spolu** | | | **66,88 USD** |
+
+Termín dodania: zatiaľ neurčený (TBD). Splatnosť faktúry 30 dní. Logistika zatvorená do 31. 12. 2026, takže dodanie v januári 2027.
+
+Poznámka: LALANDE je v objednávke za 2,00 USD/ks (v ponuke pri 100 ks 2,57 USD), ELNATH za 2,22 USD/ks podľa ponuky.
